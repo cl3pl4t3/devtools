@@ -1,0 +1,4 @@
+cache/
+frames/
+__pycache__/
+*.blend*
